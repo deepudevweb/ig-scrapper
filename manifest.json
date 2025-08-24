@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "IG Profile Scraper + API",
+  "version": "1.0.0",
+  "description": "Scrape Instagram profile info (username, email, followers, location) and send to your API as JSON.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://www.instagram.com/*"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

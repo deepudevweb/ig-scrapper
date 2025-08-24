@@ -1,0 +1,122 @@
+/* content.css */
+#igsp-panel {
+    position: fixed;
+    top: 80px;
+    right: 12px;
+    width: 340px;
+    max-height: 80vh;
+    overflow: auto;
+    z-index: 2147483647;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.22);
+    border-radius: 12px;
+    background: #ffffff;
+    color: #111;
+    border: 1px solid rgba(0,0,0,0.1);
+  }
+  
+  #igsp-panel.dark {
+    background: #111;
+    color: #f3f3f3;
+    border-color: #333;
+  }
+  
+  #igsp-panel .igsp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    background: inherit;
+    z-index: 1;
+  }
+  
+  #igsp-panel .igsp-title {
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  #igsp-panel .igsp-controls {
+    display: flex;
+    gap: 8px;
+  }
+  
+  #igsp-panel button,
+  #igsp-panel input,
+  #igsp-panel textarea {
+    font: inherit;
+  }
+  
+  #igsp-panel .igsp-body {
+    padding: 12px;
+  }
+  
+  #igsp-panel .row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+  }
+  
+  #igsp-panel label {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-bottom: 4px;
+  }
+  
+  #igsp-panel input[type="text"],
+  #igsp-panel input[type="url"],
+  #igsp-panel input[type="number"],
+  #igsp-panel textarea {
+    padding: 8px 10px;
+    border: 1px solid rgba(0,0,0,0.15);
+    border-radius: 8px;
+    background: transparent;
+    color: inherit;
+  }
+  
+  #igsp-panel .igsp-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+  }
+  
+  #igsp-panel .primary {
+    background: #1877f2;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  #igsp-panel .secondary {
+    background: transparent;
+    color: inherit;
+    border: 1px solid rgba(0,0,0,0.2);
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  #igsp-status {
+    font-size: 12px;
+    margin-top: 8px;
+    opacity: 0.85;
+    white-space: pre-wrap;
+  }
+  
+  #igsp-handle {
+    position: fixed;
+    top: 80px;
+    right: 360px;
+    z-index: 2147483647;
+    background: #1877f2;
+    color: #fff;
+    padding: 8px 10px;
+    border-radius: 8px 0 0 8px;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    display: none;
+  }

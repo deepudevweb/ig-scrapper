@@ -1,0 +1,51 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>IG Scraper Options</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; padding: 20px; max-width: 720px; margin: auto; }
+      .row { margin-bottom: 14px; display: flex; flex-direction: column; }
+      label { font-size: 13px; margin-bottom: 6px; opacity: 0.8; }
+      input[type="text"], input[type="url"], select, textarea {
+        padding: 10px; border: 1px solid #ccc; border-radius: 8px; font: inherit;
+      }
+      textarea { min-height: 100px; }
+      .inline { display: flex; gap: 12px; align-items: center; }
+      button { padding: 10px 14px; border: none; background: #1877f2; color: #fff; border-radius: 8px; cursor: pointer; }
+      .muted { opacity: 0.8; font-size: 12px; }
+      #status { margin-top: 10px; font-size: 12px; opacity: 0.9; white-space: pre-wrap; }
+    </style>
+  </head>
+  <body>
+    <h2>IG Profile Scraper — Options</h2>
+    <div class="row">
+      <label>API URL (your endpoint that receives JSON)</label>
+      <input type="url" id="apiUrl" placeholder="https://your-server.com/ingest" />
+      <div class="muted">We will send JSON like: {"username","profileUrl","email","followers","location"}</div>
+    </div>
+    <div class="row">
+      <label>HTTP Method</label>
+      <select id="httpMethod">
+        <option value="POST">POST</option>
+        <option value="PUT">PUT</option>
+      </select>
+    </div>
+    <div class="row">
+      <label>Custom Headers (JSON)</label>
+      <textarea id="headersJson" placeholder='{"Authorization":"Bearer YOUR_TOKEN"}'></textarea>
+      <div class="muted">Use valid JSON. Content-Type: application/json is added automatically.</div>
+    </div>
+    <div class="row inline">
+      <input type="checkbox" id="autoSend" />
+      <label for="autoSend">Auto-send after detection</label>
+    </div>
+    <div class="row inline">
+      <button id="save">Save</button>
+      <button id="testPerms">Request Host Permission</button>
+    </div>
+    <div id="status"></div>
+
+    <script src="options.js"></script>
+  </body>
+</html>
